@@ -1,0 +1,10 @@
+This directory defines the high-level concepts, business logic, and architecture of this project using markdown. It is managed by [lat.md](https://www.npmjs.com/package/lat.md) — a tool that anchors source code to these definitions. Install the `lat` command with `npm i -g lat.md` and run `lat --help`.
+
+## Sections
+
+Index of all top-level documentation sections.
+
+- [[architecture]] — Build tooling, entry point, and component tree overview.
+- [[components]] — Functional component patterns, props, and composition.
+- [[styling]] — Bootstrap 5 CSS integration and class usage.
+- [[state]] — Local state management with `useState` and callback patterns.

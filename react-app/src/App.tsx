@@ -1,3 +1,5 @@
+// @lat: [[components#App]]
+// @lat: [[state#Local state patterns]]
 import { useState } from "react";
 
 import Alert from "./components/Alert";

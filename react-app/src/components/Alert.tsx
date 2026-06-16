@@ -1,3 +1,6 @@
+// @lat: [[components#Alert]]
+// @lat: [[state#Callback pattern]]
+// @lat: [[styling#Component class usage]]
 import type { ReactNode } from "react";
 
 interface Props{

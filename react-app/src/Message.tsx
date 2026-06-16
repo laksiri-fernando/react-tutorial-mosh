@@ -1,3 +1,4 @@
+// @lat: [[components#Message]]
 function Message() {
     const name = "Laksiri";
 

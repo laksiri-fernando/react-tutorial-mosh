@@ -1,3 +1,6 @@
+// @lat: [[components#Button]]
+// @lat: [[state#Callback pattern]]
+// @lat: [[styling#Component class usage]]
 interface Props{
     children?: string
     color?: 'primary' | 'secondary' | 'success' | 'danger' | 'warning' | 'info' | 'light' | 'dark'

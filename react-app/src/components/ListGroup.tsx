@@ -1,3 +1,7 @@
+// @lat: [[components#ListGroup]]
+// @lat: [[state#Local state patterns]]
+// @lat: [[state#Callback pattern]]
+// @lat: [[styling#Component class usage]]
 //import type { MouseEvent } from "react";
 
 import { useState } from "react";
